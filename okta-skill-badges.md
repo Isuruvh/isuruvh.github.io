@@ -36,6 +36,7 @@ permalink: /okta/
 | Automate User Lifecycle Management with Workflows | 27-Sep-26 | Okta | [Verify](https://www.credly.com/badges/873f506c-ad34-4cec-adea-d438816ae419/academic_transcript) |
 | Implement Phising-Resistant MFA | 14-Nov-26 | Okta | [Verify](https://www.credly.com/earner/earned/badge/cd742293-4b4e-4197-b643-006f64c0a2f4) |
 | Evaluate the Business Impact of Phishing Resistance | 14-Nov-26 | Okta | [Verify](https://www.credly.com/earner/earned/badge/313c2c95-5462-4af0-82a4-083f2c6a59c7) |
+| Scale Agent-to-app Connections with Cross App Access (XAA)| 27-Nov-26 | Okta | [Verify](https://www.credly.com/badges/6ea4677a-3b79-48fb-bd00-825d6ab16ac1/public_url) |
 
 ---
 
