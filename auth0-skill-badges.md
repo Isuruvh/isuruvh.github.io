@@ -26,6 +26,15 @@ permalink: /auth0/
 | Logging and Monitoring Best Practices | 08-Nov-26 | Auth0 | [Verify](https://www.credly.com/earner/earned/badge/59d2236a-9d21-4634-91af-a1ddd7d3236f) |
 | Securing AI Agents | 08-Nov-26 | Auth0 | [Verify](https://www.credly.com/earner/earned/badge/c6163f17-4602-4e23-a9aa-8e33350600cc) |
 | Secure Your RAG Pipelines with Auth0 Fine-Grained Access | 08-Nov-26 | Auth0 | [Verify](https://www.credly.com/earner/earned/badge/2a8adc41-5f69-453a-8437-ade79a0d06b6)|
+| Logging and Monitoring Best Practices | 08-Nov-26 | Auth0 | [Verify](https://www.credly.com/earner/earned/badge/59d2236a-9d21-4634-91af-a1ddd7d3236f) |
+| Auth0 Security Best Practices | 08-Nov-26 | Auth0 | [Verify](https://www.credly.com/earner/earned/badge/c7a4ead7-cf39-4c5d-bf0a-ac0da4ee7cb7) |
+| Evaluate the Business Impact of Phishing Resistance | 08-Nov-26 | Auth0 | [Verify](https://www.credly.com/earner/earned/badge/313c2c95-5462-4af0-82a4-083f2c6a59c7) |
+| Scale Agent-to-app Connections with Cross App Access (XAA) | 08-Nov-26 | Auth0 | [Verify](https://www.credly.com/earner/earned/badge/6ea4677a-3b79-48fb-bd00-825d6ab16ac1) |
+| Manage Your Tenant with Auth0 MCP Server | 08-Nov-26 | Auth0 | [Verify](https://www.credly.com/earner/earned/badge/3ebec976-443a-4a54-a65b-53f773217026) |
+| Secure AI Agent Interactions with Auth for MCP | 30-Nov-26 | Auth0 | [Verify](https://www.credly.com/earner/earned/badge/2b03ee91-5404-476c-a62f-58a29d699027) |
+| AI Identity Foundations | 30-Nov-26 | Auth0 | [Verify](https://www.credly.com/earner/earned/badge/0ebe6185-7b37-48af-afa9-5ed7640f15f2) |
+| Managing Users, Organizations, and Endpoints |30-Nov-26 | Auth0 | [Verify](https://www.credly.com/earner/earned/badge/3417e588-cff5-4ea8-84fb-f24d215a8893) |
+| Manage B2B Users and Applications with Auth0 | 30-Nov-26 | Auth0 | [Verify](https://www.credly.com/earner/earned/badge/12bf7849-d671-486d-9636-3c668c6b6cd1) |
 
 ---
 
