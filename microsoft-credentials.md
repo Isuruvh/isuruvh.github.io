@@ -1,10 +1,10 @@
 ---
 layout: default
-title: Multi-Vendor Credentials
+title: Microsoft & Multi-Vendor Credentials
 permalink: /microsoft/
 ---
 
-# 🟦 Multi-Vendor Credentials
+# 🟦 Microsoft & Multi-Vendor Credentials
 
 A combined view of Microsoft certifications and other supporting multi-vendor credentials.
 
