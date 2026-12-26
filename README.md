@@ -75,9 +75,11 @@ I enjoy turning complex identity requirements into practical developer experienc
 ### Core IAM Certifications
 
 - Okta Certified Developer
+- Microsoft Certified: Cybersecurity Architect Expert
 - Microsoft Certified: Identity and Access Administrator Associate
 - Microsoft Certified: Windows Server Administrator Associate
 - SailPoint Identity Security Leader Credential
+- PingOne Advanced Identity Cloud Learner
 
 ### Supporting Certifications
 
